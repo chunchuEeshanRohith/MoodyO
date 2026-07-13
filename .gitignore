@@ -1,0 +1,4 @@
+node_modules
+*.safetensors
+.next
+.env
